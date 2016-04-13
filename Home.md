@@ -1,6 +1,6 @@
 ## Como criar uma aplicação para conversar com a API do Sage One Brasil
 
-É necessário ter uma conta no [github](https://github.com), e registrar ao menos uma aplicação junto à [API do Sage One](https://developers.sageone.com/).
+É necessário ter uma conta no [github](https://github.com) e registrar ao menos uma aplicação junto à [API do Sage One](https://developers.sageone.com/).
 
 Uma vez atendidos estes requisitos, siga o procedimento abaixo:
 
@@ -13,7 +13,7 @@ Uma vez atendidos estes requisitos, siga o procedimento abaixo:
 3. Depois de permitir o acesso, o navegador redireciona para uma tela como esta:
 ![Passo 1](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo1.png)
 
-4. No campo intitulado `Registered Applications`, clique no botão `Register an app`:
+4. Na área intitulada `Registered Applications`, clique no botão `Register an app`:
 ![Passo 2](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo2.png)
 
 5. Aceite os termos de uso:
