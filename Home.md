@@ -90,6 +90,6 @@ De posse de uma URL como esta, fornecida pela aplicação recém registrada, é 
 
 deverá aparecer na tela, pedido ao usuário para permitir que a aplicação em questão acesse a conta Sage One.
 
-** Este passo é muito importante, pois garante que o cliente está ciente de que sua conta Sage One será acessada por uma aplicação devidamente registrada junto à API. É através deste procedimento que o cliente expressa seu consentimento com o acesso à sua conta por uma aplicação. Isso é um requisito fundamental para os padrões de segurança da Sage. **
+**Este passo é muito importante, pois garante que o cliente está ciente de que sua conta Sage One será acessada por uma aplicação devidamente registrada junto à API. É através deste procedimento que o cliente expressa seu consentimento com o acesso à sua conta por uma aplicação. Isso é um requisito fundamental para os padrões de segurança da Sage.**
 
 Ao permitir este acesso, a aplicação registrada em https://developers.sageone.com/ e autorizada através da URL citada acima, será capaz de manipular a conta Sage One associada, emitindo notas, cadastrando produtos, clientes, etc. Para mais detalhes das operações suportadas atualmente pela API do Sage One Brasil, utilize nossa página wiki.
