@@ -65,7 +65,7 @@ Temos uma biblioteca de acesso escrita em ruby. Você pode usa-la se quiser. Ela
  - https://github.com/Sage/sageone_api_ruby_sdk
 
 
-Seguem ainda alguns exemplos de aplicações que conversam com a [API do Sage One](https://developers.sageone.com/) podem ser encontrados nos seguintes links:
+Seguem alguns exemplos de aplicações que conversam com a [API do Sage One](https://developers.sageone.com/):
 
 Ruby:
  - https://github.com/Sage/sageone_api_ruby_sample
