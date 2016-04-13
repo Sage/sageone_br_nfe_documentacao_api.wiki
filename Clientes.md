@@ -1,5 +1,5 @@
 # Buscar todos os clientes
-Retorna uma lista de clientes separada por páginas. Cada página contém 29 clientes:
+Retorna uma lista de clientes separada por páginas. Cada página contém 20 clientes:
 
 `GET /notafiscal/api/v1/clients.sdata`
 
