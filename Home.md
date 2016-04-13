@@ -56,7 +56,8 @@ Sage One através da API.
 A documentação oficial da API pode ser encontrada em:
  - https://developers.sageone.com/docs/en/v1
 
-As seções mais relevantes são `Authentication`, `Signing your requests`, `Making an API call` e `Code Samples`, conforme:
+As seções mais relevantes são `Authentication`, `Signing your requests`, `Making an API call` e `Code Samples`, conforme pode ser observado na seguinte imagem:
+
 ![Seções Relevantes](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/secoes_relevantes_do_menu_da_api.png)
 
 
@@ -85,11 +86,12 @@ uma conexão com o Sage One. Por exemplo:
 
 `https://app.br.sageone.com/oauth2/auth?client_id=aaaaaaaaaaaaaaaaeeee&redirect_uri=https%3A%2F%2Fdevs.s1.br%2Fcallback&response_type=code`
 
-De posse de uma URL como esta, fornecida pela aplicação recém registrada, é necessário acessar a conta do Sage One que será manipulada pela aplicação. Depois de ter logado com a conta do cliente, deve-se inserir a URL na barra de endereços, e uma página semelhante a esta:
+De posse de uma URL como esta, fornecida pela aplicação recém registrada, é necessário acessar a conta do Sage One que será manipulada pela aplicação. Depois de ter logado na conta Sage One que será manipulada pela aplicação, deve-se inserir a URL na barra de endereços, e uma página semelhante a esta:
+
 ![Passo 7](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo7.png)
 
 deverá aparecer na tela, pedido ao usuário para permitir que a aplicação em questão acesse a conta Sage One.
 
-**Este passo é muito importante, pois garante que o cliente está ciente de que sua conta Sage One será acessada por uma aplicação devidamente registrada junto à API. É através deste procedimento que o cliente expressa seu consentimento com o acesso à sua conta por uma aplicação. Isso é um requisito fundamental para os padrões de segurança da Sage.**
+###**Este passo é muito importante, pois garante que o cliente está ciente de que sua conta Sage One será acessada por uma aplicação devidamente registrada junto à API. É através deste procedimento que o cliente expressa seu consentimento com o acesso à sua conta por uma aplicação. Isso é um requisito fundamental para os padrões de segurança da Sage.**
 
-Ao permitir este acesso, a aplicação registrada em https://developers.sageone.com/ e autorizada através da URL citada acima, será capaz de manipular a conta Sage One associada, emitindo notas, cadastrando produtos, clientes, etc. Para mais detalhes das operações suportadas atualmente pela API do Sage One Brasil, utilize nossa página wiki.
+Ao permitir este acesso, a aplicação registrada em https://developers.sageone.com/ e autorizada através da URL citada acima, será capaz de manipular a conta Sage One associada, emitindo notas, cadastrando produtos, clientes, etc. Para mais detalhes das operações suportadas atualmente pela API do Sage One Brasil, utilize as páginas ao lado.
