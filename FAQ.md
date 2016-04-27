@@ -1,6 +1,6 @@
 # FAQ
 
-Abaixo estão listadas algumas das funcionalidades ainda não implementadas pela API do Sage One Brasil. Estamos cientes da necessidade de implementa-las, e elas serão incluídas em nosso fluxo de desenvolvimento conforme suas respectivas demandas. Você pode nos ajudar a compreender melhor essas demandas enviando-nos um email com comentários sobre o seu contexto e a sua necessidade [abrindo um issue](https://github.com/Sage/sageone_br_nfe_documentacao_api/issues).
+Abaixo estão listadas algumas das funcionalidades ainda não implementadas pela API do Sage One Brasil. Estamos cientes da necessidade de implementa-las, e elas serão incluídas em nosso fluxo de desenvolvimento conforme suas respectivas demandas. Você pode nos ajudar a compreender melhor essas demandas enviando-nos um email com comentários sobre o seu contexto e a sua necessidade [abrindo uma requisição de benfeitoria](https://github.com/Sage/sageone_br_nfe_documentacao_api/issues).
 
 ### NFe
 - Consulta de status;
