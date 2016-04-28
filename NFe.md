@@ -1,4 +1,4 @@
-## Para criar uma nova NFe:
+## Para criar um rascunho de uma NFe:
 
 `POST /notafiscal/v1/nfes/new`
 
@@ -36,6 +36,14 @@ Com os seguintes parâmetros:
 'items[1][product][unit]' = 'kg'
 'items[1][product][barcode]' = '1234'
 'items[1][product][price]' = 15.43
-
 ```
 
+## Para criar e emitir uma NFe
+
+Utilize os mesmoes parâmetros, mas use esta URL:
+
+`POST /notafiscal/v1/nfes/authorize`
+
+### BUGs conhecidos: 
+
+A emissão de NFes contém uma falha causada por uma alteração recente no fluxo de execução, resultando na falta de assinatura de uma nota antes de ser enviada à SEFAZ. Este erro provavelmente ocorre também na emissão de NFCes.
