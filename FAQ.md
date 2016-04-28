@@ -18,6 +18,8 @@ Hoje, você pode utilizar a API do Sage One Brasil para efetuar as seguintes ope
 Hoje, ao emitir uma NFe utilizando a API, você pode se deparar com o erro: `A Nota Fiscal deve ser Nova.`
 
 Se isto acontecer, a nota ficará armazenada como rascunho no Sage One, e você poderá emiti-la utilizando o próprio navegador WEB. Este problema não deve persistir por muito tempo. Assim que estiver resolvido a presente documentação será atualizada.
+***
+Ao emitir uma NF, nem todos os campos do cliente são tratados pelo Sage One. Por exemplo, ao enviar dados sobre o endereço você poderá verificar que ao logar na sua conta Sage One via navegador, o cadastro do cliente não ficou completo. Este problema está atualmente sob análise e deve ser corrigido em breve.
 
 
 ## As seguintes funcionalidades **NÃO** são suportadas atualmente pela API do Sage One Brasil
