@@ -18,7 +18,7 @@ Caso queira saber mais, visite as páginas listadas no menu localizado no canto 
 
   ![Menu da Wiki](https://github.com/Sage/sageone_br_nfe_documentacao_api/blob/master/imagens/wiki_menu.png)
  
- (imagem meramente ilustrativa)
+ _(imagem meramente ilustrativa)_
 
 ## BUGs conhecidos
 Hoje, ao emitir uma NFe utilizando a API, você pode se deparar com o erro: `A Nota Fiscal deve ser Nova.`
