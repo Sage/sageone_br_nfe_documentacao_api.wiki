@@ -3,10 +3,10 @@
 ## Para quê posso usar a API do Sage One Brasil?
 
 Hoje, você pode utilizar a API do Sage One Brasil para efetuar as seguintes operações:
-- [Listar as *Categorias de ICMS* cadastradas na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Categorias-de-ICMS)
-- [Listar os *Clientes cadastrados* na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Clientes)
-- [Listar as *Configurações da sua Empresa*](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Minha-Empresa)
-- [Listar os *Produtos cadastrados* na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Produtos)
+- [Listar as **Categorias de ICMS** cadastradas na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Categorias-de-ICMS)
+- [Listar os **Clientes cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Clientes)
+- [Listar as **Configurações da sua Empresa**](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Minha-Empresa)
+- [Listar os **Produtos cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Produtos)
 - [Emitir NFSes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFSe)
 - [Emitir NFCes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFCe)\*
 - [Emitir NFes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFe)\*
@@ -14,7 +14,7 @@ Hoje, você pode utilizar a API do Sage One Brasil para efetuar as seguintes ope
 
 \* Conforme as configurações da sua empresa, você poderá enfrentar alguns erros ao emitir NFCes e NFes. Veja a seção de [[BUGs conhecidos|FAQ#bugs-conhecidos]] (abaixo).
 
-Caso queira saber mais, visite as páginas listadas neste menuzinho à direita. Ali temos seções com informações específicas para cada uma das funcionalidades. O menu com estas funcionalidades se parece com esta imagem:
+Caso queira saber mais, visite as páginas listadas no menu localizado no canto superior direito desta página. Ali temos seções com informações específicas para cada uma das funcionalidades. O menu com estas funcionalidades se parece com esta imagem:
 
   ![Menu da Wiki](https://github.com/Sage/sageone_br_nfe_documentacao_api/blob/master/imagens/wiki_menu.png)
 
