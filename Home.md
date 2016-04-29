@@ -1,4 +1,4 @@
-#### **ATENÇÃO!**
+### **ATENÇÃO!**
 Esta documentação contempla apenas o uso da API do Sage One. Se você deseja obter informações sobre como utilizar o Sage One através do seu navegador, por favor [assista este vídeo](https://www.youtube.com/watch?v=lIC20X2Y9FA).
 
 ## Como criar uma aplicação para conversar com a API do Sage One Brasil
