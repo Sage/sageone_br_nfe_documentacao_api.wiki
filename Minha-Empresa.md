@@ -1,7 +1,7 @@
 # Minha Empresa
 Retorna os atributos cadastrados no Menu `Minha Empresa` do Sage One.
 
-`GET /notafiscal/api/v1/issuer.sdata`
+`GET /notafiscal/v1/issuer.sdata`
 
 retorna:
 
