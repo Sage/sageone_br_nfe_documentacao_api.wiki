@@ -48,7 +48,7 @@ Com os seguintes parâmetros:
 
 ## Para criar e emitir uma NFe
 
-Utilize os mesmoes parâmetros, mas use esta URL:
+Utilize os mesmos parâmetros, mas use esta URL:
 
 `POST /notafiscal/v1/nfes/authorize`
 
