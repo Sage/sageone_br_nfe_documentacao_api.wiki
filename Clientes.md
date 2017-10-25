@@ -4,7 +4,7 @@ Retorna uma lista de clientes separada por páginas. Cada página contém 20 cli
 `GET /notafiscal/v1/clients.sdata`
 
 retorna:
-
+```javascript
     {
       "$totalResults": 1,
       "$startIndex": 0,
@@ -32,7 +32,7 @@ retorna:
         {...}
       ]
     }
-
+```
 ## Buscando a próxima página
 
 Para obter a próxima página, você pode enviar o índice da primeira ocorrência:
