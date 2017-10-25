@@ -4,7 +4,7 @@ Retorna uma lista de parâmetros de Categorias de ICMS paginada.
 `GET /notafiscal/api/v1/state_tax_rule_params.sdata`
 
 Retorna:
-
+```javascript
     {
       "$totalResults": 1,
       "$startIndex": 0,
@@ -25,12 +25,12 @@ Retorna:
           "not_contributor_tax_rate" => 3.56,
           "not_contributor_credit_tax_rate" => 2.56,
           "not_contributor_notes" => 'notes...',
-          "not_contributor_cest" => '1234543',
+          "not_contributor_cest" => '1234543'
         },
         {...}
       ]
     }
-
+```
 ## Buscar a próxima página
 
 Para obter a próxima página, você pode enviar o índice da primeira ocorrência:
@@ -53,7 +53,7 @@ onde:
 * **:uf** = O Estado que deseja procurar, como `SP`
 
 Retorna:
-
+```javascript
     {
       "id" => 1,
       "state_tax_rule_id" => 2,
@@ -69,5 +69,6 @@ Retorna:
       "not_contributor_tax_rate" => 3.56,
       "not_contributor_credit_tax_rate" => 2.56,
       "not_contributor_notes" => 'notes...',
-      "not_contributor_cest" => '1234543',
+      "not_contributor_cest" => '1234543'
     }
+```
