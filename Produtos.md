@@ -5,7 +5,7 @@
 Retorna uma lista de produtos, ordenados em páginas contendo 20 ítens.
 
 Exemplo de retorno:
-
+```javascript
     {
       "$totalResults": 1,
       "$startIndex": 0,
@@ -34,7 +34,7 @@ Exemplo de retorno:
         {...}
       ]
     }
-
+```
 ## Buscar a próxima página
 
 Para obter a próxima página, você pode enviar o índice da primeira ocorrência:
