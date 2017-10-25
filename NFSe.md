@@ -16,7 +16,7 @@ Parâmetros:
   'client[cnpj]' = '15522500000160'
   'client[email]' = 'email@server.com'
   'client[telephone]' = 'myphone'
-  'client[tax_number]' = '9471714027'
+  'client[tax_number]' = '9471714027' // Inscrição Estadual
   'client[address][postal_code]' = '82540000'
   'client[address][street]' = 'Rua Ary Barroso'
   'client[address][number]' = '1234'
