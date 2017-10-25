@@ -17,7 +17,7 @@ retorna:
           "cnpj" => "15522500000160",
           "email" => "email@server.com",
           "telephone" => "myphone",
-          "tax_number" => "ISENTO",
+          "tax_number" => "9471714027", // Inscrição estadual
           "address" => {
             "postal_code" => "83030540"
             "city_name" => "Curitiba"
