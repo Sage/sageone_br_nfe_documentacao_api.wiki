@@ -26,7 +26,7 @@ retorna:
             "number" => "1234",
             "complement" => "e",
             "neighborhood" => "Silveira Da Motta",
-            "city_ibge_code" => 125506,
+            "city_ibge_code" => 125506
           }
         },
         {...}
