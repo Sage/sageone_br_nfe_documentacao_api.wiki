@@ -9,7 +9,7 @@ Com os seguintes parâmetros:
 'notes' = 'my nfe notes'
 'expedited_at' = '2015-03-12T10:42:18-03:00' // ISO-8601 format
 'nature' = 'new nature'
-'carriage_modality' = '9' // Editable on NFe, readable on NFCe
+'carriage_modality' = '9'
 'client[kind]' = 'organization', // person | organization
 'client[name]' = 'Nome Fantasia'
 'client[legal_name]' = 'Razao Social'
@@ -17,7 +17,9 @@ Com os seguintes parâmetros:
 'client[cnpj]' = '15522500000160'
 'client[email]' = 'email@server.com'
 'client[telephone]' = 'myphone'
+'client[blank_tax_number]' = false
 'client[tax_number]' = '9471714027' // Inscrição Estadual
+'client[tax_county]' = '15145102' // Inscrição Municipal
 'client[address][postal_code]' = '82540000'
 'client[address][street]' = 'Rua Ary Barroso'
 'client[address][number]' = '1234'
@@ -42,5 +44,4 @@ Com os seguintes parâmetros:
 'items[1][product][unit]' = 'kg'
 'items[1][product][barcode]' = '1234'
 'items[1][product][price]' = 15.43
-
 ```
