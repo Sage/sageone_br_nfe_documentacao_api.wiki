@@ -51,7 +51,3 @@ Com os seguintes parâmetros:
 Utilize os mesmos parâmetros, mas use esta URL:
 
 `POST /notafiscal/v1/nfes/authorize`
-
-### BUGs conhecidos: 
-
-A emissão de NFes contém uma falha causada por uma alteração recente no fluxo de execução, resultando na falta de assinatura de uma nota antes de ser enviada à SEFAZ. Este erro provavelmente ocorre também na emissão de NFCes.
