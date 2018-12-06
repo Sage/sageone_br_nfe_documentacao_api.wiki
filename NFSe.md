@@ -1,6 +1,6 @@
 # Nota Fiscal de Serviço Eletrônica
 
-## Para criar uma nova NFSe:
+## Para criar um rascunho de uma NFSe:
 
 `POST /notafiscal/v1/rpss/new`
 
