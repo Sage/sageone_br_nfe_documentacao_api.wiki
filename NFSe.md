@@ -62,14 +62,6 @@ Utilize os mesmos parâmetros, mas use esta URL:
 
 `POST /notafiscal/v1/rpss/authorize`
 
-A resposta de uma requisição para criar e autorizar uma RPS segue o formato:
-```javascript
-{
-  "success"=>true,
-  "url"=>"http://app.br.sageone.com/notafiscal/rpss/999"
-}
-```
-
 ***
 
 ## Tratamento de erros
