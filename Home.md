@@ -9,24 +9,13 @@ Uma vez atendidos estes requisitos, siga o procedimento abaixo:
 
 1. Acesse sua conta do [github](https://github.com);
 
-2. Acesse a URL da [API do Sage One](https://developers.sageone.com/);
-
-3. Depois de permitir o acesso, o navegador redireciona para uma tela como esta:
-
+2. Acesse a URL da [API do Sage One](https://developers.sageone.com/), clique no botão `Register your app now`:;
 ![Passo 1](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo1.png)
 
-
-4. Na área intitulada `Registered Applications`, clique no botão `Register an app`:
-![Passo 2](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo2.png)
-
-5. Aceite os termos de uso:
+3. Aceite os termos de uso:
 ![Passo 3](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo3.png)
 
-6. Repita o passo 4 (clicando em `Register an app`):
-
-    ![Passo 2](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo2.png)
-
-7. Preencha o formulário com informações referentes à aplicação a ser cadastrada:
+4. Preencha o formulário com informações referentes à aplicação a ser cadastrada:
 ![Passo 4](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo4.png)
 
   - Favor notar o que campo `Callback URL` é de preenchimento obrigatório;
