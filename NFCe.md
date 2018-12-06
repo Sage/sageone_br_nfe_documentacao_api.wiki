@@ -1,4 +1,4 @@
-## Para criar uma nova NFCe:
+## Para criar um rascunho de uma NFCe:
 
 `POST /notafiscal/v1/nfces/new`
 
