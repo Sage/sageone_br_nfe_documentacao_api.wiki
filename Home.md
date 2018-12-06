@@ -9,7 +9,7 @@ Uma vez atendidos estes requisitos, siga o procedimento abaixo:
 
 1. Acesse sua conta do [github](https://github.com);
 
-2. Acesse a URL da [API do Sage One](https://developers.sageone.com/), clique no botão `Register your app now`:;
+2. Acesse a URL da [API do Sage One](https://developers.sageone.com/) e clique no botão `Register your app now`;
 ![Passo 1](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo1.png)
 
 3. Aceite os termos de uso:
