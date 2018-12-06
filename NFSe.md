@@ -56,7 +56,7 @@ A resposta de uma requisição para criar uma RPS segue o formato:
 ```
 ***
 
-## Para criar e autorizar uma nova NFSe:
+## Para emitir uma NFSe:
 
 `POST /notafiscal/v1/rpss/authorize`
 
