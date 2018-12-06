@@ -4,7 +4,7 @@
 
 `POST /notafiscal/v1/rpss/new`
 
-Parâmetros:
+Com os seguintes parâmetros:
 
 ```javascript
 {
