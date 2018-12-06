@@ -1,6 +1,6 @@
 # Nota Fiscal de Serviço Eletrônica
 
-## Para criar um rascunho de uma NFSe:
+## Para criar um rascunho de uma NFSe
 
 `POST /notafiscal/v1/rpss/new`
 
@@ -56,7 +56,7 @@ A resposta de uma requisição para criar uma RPS segue o formato:
 ```
 ***
 
-## Para emitir uma NFSe:
+## Para emitir uma NFSe
 
 `POST /notafiscal/v1/rpss/authorize`
 
