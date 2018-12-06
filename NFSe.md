@@ -54,15 +54,12 @@ A resposta de uma requisição para criar uma RPS segue o formato:
   "url"=>"http://app.br.sageone.com/notafiscal/rpss/998"
 }
 ```
-***
 
 ## Para emitir uma NFSe
 
 Utilize os mesmos parâmetros, mas use esta URL:
 
 `POST /notafiscal/v1/rpss/authorize`
-
-***
 
 ## Tratamento de erros
 
@@ -72,8 +69,6 @@ Quando erros ocorrem a resposta também é enviada no formato JSON. Como exemplo
   "error":"invalid_grant"
 }
 ```
-
-***
 
 ### NOTAS:
  - O campo `Regime Especial de Tributação` está sendo implementado;
