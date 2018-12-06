@@ -70,6 +70,6 @@ Quando erros ocorrem a resposta também é enviada no formato JSON. Como exemplo
 }
 ```
 
-### NOTAS:
+## NOTAS:
  - O campo `Regime Especial de Tributação` está sendo implementado;
  - Ainda não existe uma URL para consulta de status de uma RPS.
