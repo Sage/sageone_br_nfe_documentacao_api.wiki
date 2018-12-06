@@ -46,7 +46,7 @@ Com os seguintes parâmetros:
 'items[1][product][price]' = 15.43
 ```
 
-## Para criar e emitir uma NFCe
+## Para emitir uma NFCe
 
 Utilize os mesmos parâmetros, mas use esta URL:
 
