@@ -45,3 +45,9 @@ Com os seguintes parâmetros:
 'items[1][product][barcode]' = '1234'
 'items[1][product][price]' = 15.43
 ```
+
+## Para criar e emitir uma NFCe
+
+Utilize os mesmos parâmetros, mas use esta URL:
+
+`POST /notafiscal/v1/nfces/authorize`
