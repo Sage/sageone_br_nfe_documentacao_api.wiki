@@ -17,7 +17,7 @@ Exemplo de retorno:
           "lc116_code" => 1.01,
           "city_tax_code" => 2,
           "description" => 'Service description',
-          "unit" => un 
+          "unit" => 'un'
         },
         {...}
       ]
