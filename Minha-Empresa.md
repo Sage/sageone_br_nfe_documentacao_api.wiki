@@ -21,4 +21,6 @@ retorna:
       "complement" => "1",
       "neighborhood" => "Bronx",
       "city_ibge_code" => 3159605,
+      "city_name" => "Curitiba",
+      "uf" => "PR"
     }
