@@ -50,6 +50,6 @@ Você pode filtrar somente produtos atualizados a partir de uma data específica
 
 ## Filtrar produtos por Categorias de ICMS
 
-Você pode obter uma lista de produtos que usam uma Categoria específica de ICMS:
+Você pode obter uma lista de produtos que usam uma categoria específica de ICMS:
 
 `GET /notafiscal/api/v1/products.sdata&state_tax_rule_ids=1,5,34,65`
