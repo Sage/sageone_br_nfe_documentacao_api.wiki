@@ -1,4 +1,4 @@
-# Obter todas as Categorias de ICMS
+# Buscar todas as categorias de ICMS
 Retorna uma lista de parâmetros de Categorias de ICMS paginada.
 
 `GET /notafiscal/api/v1/state_tax_rule_params.sdata`
