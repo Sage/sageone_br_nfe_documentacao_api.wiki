@@ -43,14 +43,14 @@ Você pode filtrar somente registros atualizados depois de uma data específica.
 
 `GET /notafiscal/api/v1/state_tax_rule_params.sdata&updated_after=2015-12-02T16:53:15-02:00`
 
-# Buscar Categoria para um Estado específico
+# Buscar categoria para um estado específico
 
 Com esta URL você pode obter as categorias para um estado específico
 
 `GET /state_tax_rules/:id/param/:uf.sdata`
 onde:
-* **:id** = A ID da Categoria de ICMS
-* **:uf** = O Estado que deseja procurar, como `SP`
+* **:id** = A ID da categoria de ICMS
+* **:uf** = O estado que deseja procurar, como `SP`
 
 Retorna:
 ```javascript
