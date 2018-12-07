@@ -14,11 +14,7 @@ Hoje, você pode utilizar a API do Sage One Brasil para efetuar as seguintes ope
 
 \* Conforme as configurações da sua empresa, você poderá enfrentar alguns erros ao emitir NFCes e NFes. Veja a seção de [[BUGs conhecidos|FAQ#bugs-conhecidos]] (abaixo).
 
-Caso queira saber mais, visite as páginas listadas no menu localizado no canto superior direito desta página. Ali temos seções com informações específicas para cada uma das funcionalidades. O menu com estas funcionalidades se parece com esta imagem:
-
-  ![Menu da Wiki](https://github.com/Sage/sageone_br_nfe_documentacao_api/blob/master/imagens/wiki_menu.png)
- 
- _(imagem meramente ilustrativa)_
+Caso queira saber mais, visite as páginas listadas no menu localizado no canto superior direito desta página. Ali temos seções com informações específicas para cada uma das funcionalidades.
 
 ## BUGs conhecidos
 Hoje, ao emitir uma NFe utilizando a API, você pode se deparar com o erro: `A Nota Fiscal deve ser Nova.`
