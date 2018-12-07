@@ -31,15 +31,15 @@ Abaixo estão listadas algumas das funcionalidades **ainda não implementadas** 
 #### NFe
 - Consulta de status;
 - Cancelamento;
-- Carta de Correção;
+- Carta de Correção.
 
 #### NFCe
 - Consulta de status;
-- Cancelamento;
+- Cancelamento.
 
 #### NFSe
 - Consulta de status;
-- Cancelamento (somente para as Prefeituras que aceitam cancelamento por meios eletrônicos, claro);
+- Cancelamento (somente para as Prefeituras que aceitam cancelamento por meios eletrônicos, claro).
 
 #### DANFE
 - Obtenção de uma DANFE em formato HTML de uma nota fiscal, seja ela de Produto, Serviço ou nota de Consumidor.
@@ -51,6 +51,6 @@ Abaixo estão listadas algumas das funcionalidades **ainda não implementadas** 
 - Transportadoras;*
 - Categorias de ICMS;
 - Unidades de Medida;
-- Naturezas de Operação;
+- Naturezas de Operação.
 
-\* Realiza apenas o cadastro parcial das informações ao incluir uma NFe/NFCe/NFSe
+\* Realiza apenas o cadastro parcial das informações ao incluir uma NFe/NFCe/NFSe.
