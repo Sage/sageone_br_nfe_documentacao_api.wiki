@@ -28,7 +28,7 @@ retorna:
             "complement" => "e",
             "neighborhood" => "Silveira Da Motta",
             "city_ibge_code" => 125506,
-            "city_name" => "Curitiba"
+            "city_name" => "Curitiba",
             "uf" => "PR"
           }
         },
