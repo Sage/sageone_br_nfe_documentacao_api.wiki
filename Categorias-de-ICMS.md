@@ -19,12 +19,12 @@ Retorna:
           "contributor_tax_rate" => 3.56,
           "contributor_credit_tax_rate" => 2.56,
           "contributor_notes" => 'notes...',
-          "contributor_cest" => '1234543',
           "not_contributor_cst" => '10',
           "not_contributor_base_calculation_reduction" => 50,
           "not_contributor_tax_rate" => 3.56,
           "not_contributor_credit_tax_rate" => 2.56,
           "not_contributor_notes" => 'notes...',
+          "contributor_cest" => '1234543',
           "not_contributor_cest" => '1234543'
         },
         {...}
@@ -63,12 +63,12 @@ Retorna:
       "contributor_tax_rate" => 3.56,
       "contributor_credit_tax_rate" => 2.56,
       "contributor_notes" => 'notes...',
-      "contributor_cest" => '1234543',
       "not_contributor_cst" => '10',
       "not_contributor_base_calculation_reduction" => 50,
       "not_contributor_tax_rate" => 3.56,
       "not_contributor_credit_tax_rate" => 2.56,
       "not_contributor_notes" => 'notes...',
+      "contributor_cest" => '1234543',
       "not_contributor_cest" => '1234543'
     }
 ```
