@@ -27,7 +27,7 @@ Com os seguintes parâmetros:
 'service[unique_code]' = '1'
 'service[lc116_code]' = '1.01'
 'service[city_tax_code]' = '2'
-'service[description]' = 'asdfasdfasdf'
+'service[description]' = 'Service description',
 'service[unit]' = 'un'
 'value' = 45.67
 'description' = 'lorem ipsum....'
