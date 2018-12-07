@@ -17,16 +17,19 @@ retorna:
           "cnpj" => "15522500000160",
           "email" => "email@server.com",
           "telephone" => "myphone",
+          "blank_tax_number" => false,
           "tax_number" => "9471714027", // Inscrição estadual
+          "tax_county" => "234324", Inscrição municipal,
+          "icms_contributor" => false,
           "address" => {
-            "postal_code" => "83030540"
-            "city_name" => "Curitiba"
-            "uf" => "PR",
+            "postal_code" => "83030540",
             "street" => "R. Candido De Abreu",
             "number" => "1234",
             "complement" => "e",
             "neighborhood" => "Silveira Da Motta",
-            "city_ibge_code" => 125506
+            "city_ibge_code" => 125506,
+            "city_name" => "Curitiba"
+            "uf" => "PR"
           }
         },
         {...}
