@@ -7,6 +7,7 @@ Hoje, você pode utilizar a API do Sage One Brasil para efetuar as seguintes ope
 - [Listar os **Clientes cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Clientes)
 - [Listar as **Configurações da sua Empresa**](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Minha-Empresa)
 - [Listar os **Produtos cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Produtos)
+- [Listar os **Serviços cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Serviços)
 - [Emitir NFSes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFSe)
 - [Emitir NFCes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFCe)\*
 - [Emitir NFes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFe)\*
@@ -45,10 +46,12 @@ Abaixo estão listadas algumas das funcionalidades **ainda não implementadas** 
 - Obtenção de uma DANFE em formato HTML de uma nota fiscal, seja ela de Produto, Serviço ou nota de Consumidor.
 
 #### Cadastros
-- Clientes;
-- Produtos;
-- Serviços;
-- Transportadoras;
+- Clientes*
+- Produtos*;
+- Serviços*;
+- Transportadoras*;
 - Categorias de ICMS;
 - Unidades de Medida;
 - Naturezas de Operação;
+
+* Realiza apenas o cadastro parcial ao incluir uma NFe/NFCe/NFSe
