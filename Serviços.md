@@ -50,6 +50,6 @@ Você pode filtrar somente serviços atualizados a partir de uma data específic
 
 ## Filtrar serviços por Categorias de ICMS
 
-Você pode obter uma lista de serviços que usam uma Categoria específica de ICMS:
+Você pode obter uma lista de serviços que usam uma categoria específica de ICMS:
 
 `GET /notafiscal/api/v1/services.sdata&state_tax_rule_ids=1,5,34,65`
