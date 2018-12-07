@@ -20,8 +20,9 @@ Com os seguintes parâmetros:
 'client[email]' = 'email@server.com'
 'client[telephone]' = 'myphone'
 'client[blank_tax_number]' = false
-'client[tax_number]' = '9471714027' // Inscrição Estadual
-'client[tax_county]' = '15145102' // Inscrição Municipal
+'client[tax_number]' = '9471714027' // Inscrição estadual
+'client[tax_county]' = '15145102' // Inscrição municipal
+'client[icms_contributor]' = false
 'client[address][postal_code]' = '82540000'
 'client[address][street]' = 'Rua Ary Barroso'
 'client[address][number]' = '1234'
