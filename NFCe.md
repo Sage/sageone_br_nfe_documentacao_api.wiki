@@ -29,6 +29,8 @@ Com os seguintes parâmetros:
 'client[address][complement]' = 'Apto 20'
 'client[address][neighborhood]' = 'Boa Vista' 
 'client[address][city_ibge_code]' = '4106902'
+'client[address][city_name]' = 'Curitiba',
+'client[address][uf]' = 'PR'
 'carrier[name]' = 'Transportadora'
 'carrier[cnpj]' = '15522500000160'
 'items[0][quantity]' = 1
