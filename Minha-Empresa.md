@@ -6,6 +6,7 @@ Retorna os atributos cadastrados no Menu `Minha Empresa` do Sage One.
 retorna:
 
     {
+      "email" => "notas@notasfiscais.com",
       "name" => "Fic Fac",
       "legal_name" => "Fiction Faction Business LTDA",
       "telephone" => "551122334455",
