@@ -12,7 +12,7 @@ Com os seguintes parâmetros:
 'expedited_at' = '2015-03-12T10:42:18-03:00' // ISO-8601 format
 'nature' = 'new nature'
 'carriage_modality' = '9'
-'client[kind]' = 'organization', // person | organization
+'client[kind]' = 'organization' // person | organization
 'client[name]' = 'Nome Fantasia'
 'client[legal_name]' = 'Razao Social'
 'client[cpf]' = '06087556990'
