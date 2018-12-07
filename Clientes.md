@@ -19,7 +19,7 @@ retorna:
           "telephone" => "myphone",
           "blank_tax_number" => false,
           "tax_number" => "9471714027", // Inscrição estadual
-          "tax_county" => "234324", Inscrição municipal,
+          "tax_county" => "234324", // Inscrição municipal,
           "icms_contributor" => false,
           "address" => {
             "postal_code" => "83030540",
