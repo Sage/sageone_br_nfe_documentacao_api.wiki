@@ -4,10 +4,10 @@
 
 Hoje, você pode utilizar a API do Sage One Brasil para efetuar as seguintes operações:
 - [Listar as **Categorias de ICMS** cadastradas na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Categorias-de-ICMS)
-- [Listar os **Clientes cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Clientes)
-- [Listar as **Configurações da sua Empresa**](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Minha-Empresa)
-- [Listar os **Produtos cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Produtos)
-- [Listar os **Serviços cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Serviços)
+- [Listar os **Clientes** cadastrados na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Clientes)
+- [Listar as **Configurações** da sua empresa](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Minha-Empresa)
+- [Listar os **Produtos** cadastrados na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Produtos)
+- [Listar os **Serviços** cadastrados na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Serviços)
 - [Emitir NFes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFe)\*
 - [Emitir NFCes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFCe)\*
 - [Emitir NFSes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFSe)
