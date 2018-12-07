@@ -8,14 +8,13 @@ Hoje, você pode utilizar a API do Sage One Brasil para efetuar as seguintes ope
 - [Listar as **Configurações da sua Empresa**](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Minha-Empresa)
 - [Listar os **Produtos cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Produtos)
 - [Listar os **Serviços cadastrados** na sua conta Sage One](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/Serviços)
-- [Emitir NFSes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFSe)
-- [Emitir NFCes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFCe)\*
 - [Emitir NFes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFe)\*
-
+- [Emitir NFCes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFCe)\*
+- [Emitir NFSes](https://github.com/Sage/sageone_br_nfe_documentacao_api/wiki/NFSe)
 
 \* Conforme as configurações da sua empresa, você poderá enfrentar alguns erros ao emitir NFCes e NFes. Veja a seção de [[BUGs conhecidos|FAQ#bugs-conhecidos]] (abaixo).
 
-Caso queira saber mais, visite as páginas listadas no menu localizado no canto superior direito desta página. Ali temos seções com informações específicas para cada uma das funcionalidades.
+Caso queira saber mais, visite as páginas listadas no menu localizado no canto superior direito desta página com informações específicas para cada uma das funcionalidades.
 
 ## BUGs conhecidos
 Hoje, ao emitir uma NFe utilizando a API, você pode se deparar com o erro: `A Nota Fiscal deve ser Nova.`
@@ -46,12 +45,12 @@ Abaixo estão listadas algumas das funcionalidades **ainda não implementadas** 
 - Obtenção de uma DANFE em formato HTML de uma nota fiscal, seja ela de Produto, Serviço ou nota de Consumidor.
 
 #### Cadastros
-- Clientes*
-- Produtos*;
-- Serviços*;
-- Transportadoras*;
+- Clientes;*
+- Produtos;*
+- Serviços;*
+- Transportadoras;*
 - Categorias de ICMS;
 - Unidades de Medida;
 - Naturezas de Operação;
 
-* Realiza apenas o cadastro parcial ao incluir uma NFe/NFCe/NFSe
+\* Realiza apenas o cadastro parcial das informações ao incluir uma NFe/NFCe/NFSe
