@@ -16,8 +16,8 @@ Com os seguintes parâmetros:
   'client[cnpj]' = '15522500000160'
   'client[email]' = 'email@server.com'
   'client[telephone]' = 'myphone'
-  'client[tax_number]' = '9471714027' // Inscrição estadual
-  'client[tax_county]' = '15145102' // Inscrição municipal
+  'client[tax_number]' = '9471714027' // inscrição estadual
+  'client[tax_county]' = '15145102' // inscrição municipal
   'client[icms_contributor]' = false
   'client[address][postal_code]' = '82540000'
   'client[address][street]' = 'Rua Ary Barroso'
