@@ -17,7 +17,7 @@ Hoje, você pode utilizar a API do Sage One Brasil para efetuar as seguintes ope
 Caso queira saber mais, visite as páginas listadas no menu localizado no canto superior direito desta página com informações específicas para cada uma das funcionalidades.
 
 ## BUGs conhecidos
-Hoje, ao emitir uma NFe utilizando a API, você pode se deparar com o erro: `A Nota Fiscal deve ser Nova.`
+Hoje, ao emitir uma NFe utilizando a API, você pode se deparar com o erro: `A Nota Fiscal deve ser Nova`.
 
 Se isto acontecer, a nota ficará armazenada como rascunho no Sage One, e você poderá emiti-la utilizando o próprio navegador WEB. Este problema não deve persistir por muito tempo. Assim que estiver resolvido a presente documentação será atualizada.
 ***
