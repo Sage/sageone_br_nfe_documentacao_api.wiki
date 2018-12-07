@@ -33,7 +33,7 @@ Com os seguintes parâmetros:
 'carrier[name]' = 'Transportadora'
 'carrier[cpf]' = '06087556990'
 'carrier[cnpj]' = '15522500000160'
-'carrier[tax_number]' = '9471714033' // inscrição estadual
+'carrier[tax_number]' = '9471714027' // inscrição estadual
 'items[0][quantity]' = 1
 'items[0][price]' = 15.43
 'items[0][discount]' = 13.36
