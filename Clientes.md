@@ -21,6 +21,7 @@ retorna:
           "tax_number" => "9471714027", // inscrição estadual
           "tax_county" => "234324", // inscrição municipal,
           "icms_contributor" => false,
+          "country_ibge_code" => "1058"
           "address" => {
             "postal_code" => "83030540",
             "street" => "R. Candido De Abreu",
