@@ -26,7 +26,7 @@ Uma vez atendidos estes requisitos, siga o procedimento abaixo:
 9. O navegador vai redirecionar para uma página que lista as aplicações disponíveis:
 ![Passo 5](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo5.png)
 
-10. Todas as aplicações que estiverem sendo mostradas nesta página serão reconhecidas pela [API do Sage One](https://developers.sageone.com/), e consequentemente conseguirão conversar com ela.
+10. Todas as aplicações que estiverem sendo mostradas nesta página serão reconhecidas pela [API do Sage One](https://developers.sageone.com/applications), e consequentemente conseguirão conversar com ela.
 
 11. Ao clicar sobre o nome de uma aplicação, uma página com informações detalhadas será carregada. Dentre essas informações destacam-se: `client_id`, `client_secret` e `signing_secret`, que são os dados que a aplicação deve informar à API afim de autenticar-se:
 ![Passo 6](https://github.com/cenize/sageone_br_nfe_documentacao_api/raw/master/imagens/passo6.png)
